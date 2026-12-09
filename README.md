@@ -1,2 +1,10 @@
 # Comp As a Medium Final
-My final project for Computer as a Medium class
+### My final project for Computer as a Medium class
+
+### Team: Alyx C., Julianna W.
+### Contributions:
+### Alyx: Traps, Healthpacks, Player Orientation, Bullet implementation, Healthpack Spawner, Disabling Enemy Spawns, Bubble Shield, Sprint Functionality
+### Julianna: Mana, Enumerator, Mulitple NPC Dialogue, Weapon, UI Changes
+
+### My Biggest Challenge has been working with the animator, its still very unintuitive to me and implementation feels really janky
+### I do want to keep working on either this project or more unity as a whole. Getting in there and getting my hands dirty with C# has been very fun for me.
