@@ -6,5 +6,7 @@
 ### Alyx: Traps, Healthpacks, Player Orientation, Bullet implementation, Healthpack Spawner, Disabling Enemy Spawns, Bubble Shield, Sprint Functionality
 ### Julianna: Mana, Enumerator, Mulitple NPC Dialogue, Weapon, UI Changes
 
-### My Biggest Challenge has been working with the animator, its still very unintuitive to me and implementation feels really janky
+### Alyx- My Biggest Challenge has been working with the animator, its still very unintuitive to me and implementation feels really janky
 ### I do want to keep working on either this project or more unity as a whole. Getting in there and getting my hands dirty with C# has been very fun for me.
+
+Julianna- Learning and absorbing all the information for a new system is always a little challenging, the biggest challenge would probably be learning the code. I might keep working on this when I have time I'd love to learn just more about unity and how to use it.
